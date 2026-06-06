@@ -36,6 +36,13 @@ yarn-error.log*
 # vercel
 .vercel
 
+# netlify
+.netlify
+
+# uploaded files (runtime, not in repo)
+/public/uploads/menu/*
+!/public/uploads/menu/.gitkeep
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
